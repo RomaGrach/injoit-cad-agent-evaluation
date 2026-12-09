@@ -4,10 +4,15 @@
 
 Для каждого из четырёх вариантов модели взяты индивидуальные прогнозы из двух зафиксированных состояний исследовательского репозитория T-FLEX-MCP. Происхождение данных указано идентификаторами Git. Для расчёта таблиц доступ к исходному проекту не нужен.
 
-| Итерация | Версия исходных данных | Файлы |
-|---|---|---|
-| EXP-005, режим S20 | `12bb7a211ed2d5516abf950cf0dfed86e063d158` | `experiments/small-llm/EXP-005/results/gpu_rtx3060/{model}_s20.json` |
-| EXP-014, нативная генерация | `fb8b88ee1c34a9bc61da723d6da4600b9f1f57b4` | `experiments/small-llm/EXP-014/results/{model}_native.json` |
+### EXP-005
+
+В режиме S20 выбор метки декодирован в поле `s20_answer` таблицы [results.csv](results.csv). Источник — версия `12bb7a211ed2d5516abf950cf0dfed86e063d158`, файлы `experiments/small-llm/EXP-005/results/gpu_rtx3060/{model}_s20.json`.
+
+### EXP-014
+
+Результат нативной генерации представлен полями `native_answer` и `native_outcome` той же [таблицы](results.csv). Источник — версия `fb8b88ee1c34a9bc61da723d6da4600b9f1f57b4`, файлы `experiments/small-llm/EXP-014/results/{model}_native.json`.
+
+### Общие условия
 
 В именах файлов `{model}` принимает значения `qwen3`, `littlelamb`, `hammer` и `xlam`. Строка LittleLamb обозначает LittleLamb Tool-Calling. В EXP-014 условия зафиксированы в `RESULT.md` и `results/environment.json`. Эталонные решения сверены с набором `locked_test_v1.jsonl`. Сводки использованы для контроля после извлечения.
 
